@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Quiz Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Quiz Generator</h1>
+    <p>Test your knowledge with interactive quizzes</p>
+  </header>
+
+  <div class="container">
+    <div class="setup">
+      <h2>Select Quiz Topic</h2>
+
+      <select id="topic">
+        <option value="programming">Programming</option>
+        <option value="ai">Artificial Intelligence</option>
+        <option value="general">General Knowledge</option>
+      </select>
+
+      <h2>Select Difficulty</h2>
+
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <div id="quizBox" class="hide">
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <h2 id="question"></h2>
+
+      <div id="options"></div>
+
+      <button id="nextBtn">Next Question</button>
+    </div>
+
+    <div id="resultBox" class="hide">
+      <h2>Quiz Completed</h2>
+
+      <p id="scoreText"></p>
+
+      <button onclick="location.reload()">Restart Quiz</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Quiz Generator | Developed using HTML, CSS, JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
